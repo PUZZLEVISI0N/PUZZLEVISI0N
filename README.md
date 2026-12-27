@@ -10,4 +10,4 @@
 
 <br clear="left" />
 
-$$\Large\textbf{\color{#3d354b}{l}\color{#5c526e}{a}\color{#756c8a}{l}\color{#8e89a6}{a}\color{#b3afc6}{l}\color{#d8d6e6}{a}}$$
+$$\Huge\textbf{\color{#3d354b}{l}\color{#5c526e}{a}\color{#756c8a}{l}\color{#8e89a6}{a}\color{#b3afc6}{l}\color{#d8d6e6}{a}}$$
